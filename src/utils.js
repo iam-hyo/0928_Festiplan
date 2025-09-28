@@ -1,0 +1,3 @@
+export const EN2KO={"Seoul":"서울","Busan":"부산","Daegu":"대구","Incheon":"인천","Gwangju":"광주","Daejeon":"대전","Ulsan":"울산","Sejong":"세종","Gyeonggi":"경기","Gyeonggi-do":"경기","Gangwon":"강원","Gangwon-do":"강원","Chungcheongbuk-do":"충북","Chungcheongnam-do":"충남","Jeollabuk-do":"전북","Jeollanam-do":"전남","Gyeongsangbuk-do":"경북","Gyeongsangnam-do":"경남","Jeju":"제주","Jeju-do":"제주"}
+export function toKoreanProv(name){ if(!name) return name; let n=String(name); let n2=n.replace(' Province','').replace(' Metropolitan City','').replace(' Special City','').replace(' City','').replace(' State',''); let n3=n2.replace('-do','').trim(); return EN2KO[n2]||EN2KO[n3]||n }
+export function sleep(ms){ return new Promise(r=>setTimeout(r,ms)) }
